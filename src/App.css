@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculadora {
+  background: #0f0f1a;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  width: 340px;
+}
+
+.display {
+  background: #1a1a2e;
+  color: #00ffcc;
+  font-size: 2.8rem;
+  text-align: right;
+  padding: 20px 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  min-height: 80px;
+  overflow: hidden;
+  word-break: break-all;
+}
+
+.botones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.boton {
+  background: #2a2a40;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.boton:hover {
+  background: #3a3a55;
+  transform: scale(1.05);
+}
+
+.boton:active {
+  transform: scale(0.95);
+}
+
+.operador {
+  background: #ff6b35;
+}
+
+.operador:hover {
+  background: #ff8555;
+}
+
+.funcion {
+  background: #4a4a6a;
+}
+
+.igual {
+  background: #00b894;
+  grid-row: span 2;
+}
+
+.igual:hover {
+  background: #00d1a7;
+}
+
+.cero {
+  grid-column: span 2;
+}
